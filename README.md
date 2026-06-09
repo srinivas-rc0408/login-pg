@@ -1,4 +1,4 @@
-# LOGIN Page - Premium UI/UX
+# LOGIN Page - [Premium UI/UX]
 
 A modern, professional login page with stunning animations, responsive design, and excellent user experience.
 
@@ -15,6 +15,7 @@ A modern, professional login page with stunning animations, responsive design, a
 - **Smooth Animations**: Transitions and animations on all interactive elements
 
 ## 📁 Project Structure
+
 
 ```
 login-page/
@@ -46,6 +47,7 @@ cd LOGIN-pg
 
 2. Open in browser:
 ```bash
+
 # Option 1: Direct file opening
 Open src/index.html in your browser
 
@@ -58,20 +60,21 @@ npm install
 npm start
 ```
 
-## 🎨 Customization
+## 🎨 Customizations
+
 
 ### Colors
 Edit the color variables in `src/styles/main.css`:
 - Primary gradient: `#667eea` to `#764ba2`
 - Accent colors: Pink, cyan available in animations
 
-### Branding
+### Brandings
 Modify in `src/index.html`:
 - App name: Change "YourApp" to your brand
 - Logo icon: Replace the rocket icon with your own
 - Features section: Customize the three feature points
 
-### Form Validation
+### Form Validations
 Edit validation rules in `src/scripts/login.js`:
 - Username minimum length
 - Password requirements
